@@ -63,9 +63,6 @@ func Convolve(rain, uh []float64) []float64 {
 	if len(rain) == 0 || len(uh) == 0 {
 		return nil
 	}
-	if len(rain) < len(uh) {
-		return nil
-	}
 	L := len(rain) + len(uh) - 1
 	out := make([]float64, L)
 	for t := 0; t < L; t++ {
